@@ -41,3 +41,7 @@
 - Pushed branch with GitHub App authentication to `origin/task/speckit-constitution-bootstrap`.
 - Verified open pull request exists for this branch:
   - PR: `https://github.com/fishdan/testair/pull/1`
+
+2026-12-03 Update – Machine check-in hook step:
+- Added the repo-local MACHINE CHECK-IN HOOK section to `start.ai` (after the `.repo_ai` bootstrap) and copied `scripts/check-checkin-hook.sh` and `scripts/check-checkin-hook.ps1` from `fishdan/fishdan-terraform` main.
+- Recorded the step in `speckit/machine-checkin-hook.md`. Open PR #2 was left untouched. No tester, plan, or secrets change.
